@@ -1,0 +1,90 @@
+/* Медиа запросы */
+@media (max-width: 1200px) {
+
+}
+
+
+@media (max-width: 992px) {
+
+}
+
+/* Планшет */
+@media (max-width: 769px) {
+    .hero__title {
+        font-size: 52px;
+    }
+    .header__nav {
+        display: none;
+    }
+    .header__burger {
+        display: block;
+    }
+    .about__flex {
+        flex-direction: column;
+    }
+    .about__info {
+        max-width:none;
+    }
+    .about__cards {
+        margin-top: 40px;
+        justify-content: center;
+    }
+    .services__content {
+        flex-direction: column;
+        row-gap: 30px;
+    }
+    .services__wrapper {
+        justify-content: space-between;
+    }
+    .services__cards {
+        grid-template-columns: 1fr;
+        row-gap: 30px;
+    }
+    .newSletter{
+    flex-direction: column;
+    gap: 40px;
+    }
+}
+@media (max-width: 500px) 
+{
+    .hero__title{
+        font-size: 32px;
+        padding: 0px 5px;
+    }
+    .hero__subtitle{
+        font-size: 12px;
+        padding:0 10px;
+    }
+    .about__cards{
+        flex-wrap: wrap;
+        gap: 20px;
+     }
+     .services__wrapper{
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 20px;
+     }
+    .newSletter__form{
+        flex-direction: column;
+        gap: 40px;
+    }
+.newSletter__btn{
+    width: 100%;
+    max-width: 250px;
+}
+.newSletter__input{
+    width: 100%;
+    max-width: 250px;
+}
+.footer__nav{
+    flex-wrap: wrap;
+    gap: 20px;
+}
+}
+@media (max-width: 320px){
+    .copyright{
+        padding: 10px;
+        flex-wrap: wrap;
+
+    }
+} 
